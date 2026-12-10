@@ -93,7 +93,7 @@ If you already have the corpus JSONL, you can use it directly. To extract a new 
 
 Run the regression tests with `python -m unittest discover -s src/tests` from the repository root.
 
-[corpus]: https://zenodo.org/records/24976303?preview=1&token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjNlOGE0YzNkLTFmNjctNDkzNy1iZGU1LTIyODAzZjQ5ZWNiNiIsImRhdGEiOnt9LCJyYW5kb20iOiIxMDJkNzU4ZmJlMjU4NmNkZmNkMGFhMTM1M2NiZjNiMCJ9.HT2Ywem37Z0TBxN3kX69iGINOEnsLfUu5OhMUVwG17vQuOJq823tenEKQtqYuKf5A7LNa2MuCvLZrHANLhmFOA
+[corpus]: https://zenodo.org/records/24976303
 
 ## Reported bugs
 
