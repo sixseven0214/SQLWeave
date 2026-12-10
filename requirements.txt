@@ -1,0 +1,3 @@
+sqlglot @ https://codeload.github.com/tobymao/sqlglot/tar.gz/a04d327b10902537a414f0fa64f91afa1e622e32
+PyMySQL==1.2.0
+sqlparse==0.5.5
